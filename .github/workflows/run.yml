@@ -54,8 +54,8 @@ jobs:
       - name: Push
         run: |
           set -ex
-          git config user.name 'mintsuki'
-          git config user.email 'mintsuki@users.noreply.github.com'
+          git config user.name 'iProgramInCpp's Bot'
+          git config user.email 'iprogramincpp@gmail.com'
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/osdev0/freestnd-c-hdrs.git
           while true; do \
             git pull --all; \
