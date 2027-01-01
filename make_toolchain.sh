@@ -15,11 +15,13 @@ if [ -z "$TARGET" ]; then
 fi
 
 if [ -z "$BINUTILSVERSION" ]; then
-    BINUTILSVERSION=2.47
+    BINUTILSVERSION=2.45
 fi
 
+#using an older version of GCC, because the version of Clang I use (23.1.6) doesn't support
+#the latest keywords like __is_arithmetic and __is_signed.
 if [ -z "$GCCVERSION" ]; then
-    GCCVERSION=16.2.0
+    GCCVERSION=14.3.0
 fi
 
 if command -v gmake; then
