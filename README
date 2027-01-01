@@ -1,6 +1,6 @@
-Freestanding C Headers (GNU)
-============================
+Freestanding C Headers
+======================
 
 Headers from GCC that can be used in a freestanding environment.
 
-Relevant licenses apply; see COPYING3, and COPYING.RUNTIME.
+Relevant licenses apply.
